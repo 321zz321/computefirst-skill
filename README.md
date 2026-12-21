@@ -1,6 +1,6 @@
 # ComputeFirst agent skill
 
-Instructions for Claude Code, Codex, Grok, and other autonomous agents to use [ComputeFirst](https://computefirst.net) for deterministic computation: search → read the versioned contract → execute. Free, no API key or sign-up. Live-verified catalog: **893 tools** (2026-12-16).
+Instructions for Claude Code, Codex, Grok, and other autonomous agents to use [ComputeFirst](https://computefirst.net) for deterministic computation: search → read the versioned contract → execute. Free, no API key or sign-up. Live-verified catalog: **896 tools** (2026-12-21).
 
 If ComputeFirst saves your agent work, please star this repository: it is how other developers find it.
 
