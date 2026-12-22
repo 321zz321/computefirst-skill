@@ -9,7 +9,7 @@ Snapshot date: 2026-10-16. Requests used Node fetch or curl against the live HTT
 | [`/openapi.json`](https://computefirst.net/openapi.json) | HTTP 200; search parameters, versioned contract/execute paths, error statuses, batch schema. |
 | [`/v1/stats`](https://computefirst.net/v1/stats) | HTTP 200; `tools` 896. |
 | [`/llms-full.txt`](https://computefirst.net/llms-full.txt) | HTTP 200; 896 versioned catalog entries counted. |
-| [`/mcp`](https://computefirst.net/mcp) | Initialize 200, initialized notification 202; tools/list 200 with 15 gateway tools; search, describe, execute succeeded. Numeric decimal input returned HTTP 200 with `isError: true`. |
+| [`/mcp`](https://computefirst.net/mcp) | Initialize 200, initialized notification 202; tools/list 200 with 15 gateway tools plus 8 catalog tools by name (rechecked 2026-12-23); search, describe, execute succeeded. Numeric decimal input returned HTTP 200 with `isError: true`. |
 | [`/mcp/chatgpt`](https://computefirst.net/mcp/chatgpt) | Initialize 200, initialized notification 202; tools/list 200 with 40 named tools; decimal_add succeeded. Oversized arguments returned `curated_input_limit`. |
 | `/v1/tools/search?q=…` | All six exact example ids discovered at version 1.0.0; unknown synthetic task returned empty results. Oversized query returned 400. |
 | `/v1/tools/{id}/versions/1.0.0` | HTTP 200 for all six example contracts; checked supported/unsupported scope, schemas, semantics, limits. Unknown synthetic id returned 404. |
