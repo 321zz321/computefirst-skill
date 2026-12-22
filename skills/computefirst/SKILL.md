@@ -39,7 +39,7 @@ Claude Code connection:
 claude mcp add --transport http computefirst https://computefirst.net/mcp
 ```
 
-The full Streamable HTTP endpoint exposes `search` (`query`, optional `limit`), `describe` (`id`, `version`), and `execute` (`id`, `version`, `input`) among 15 gateway tools. Those gateways access the 896-tool catalog. The curated https://computefirst.net/mcp/chatgpt endpoint instead exposes 40 named operations, such as `decimal_add`, taking tool arguments directly; it has no generic search/describe/execute gateway. Read its listed schemas; its limits are smaller.
+The full Streamable HTTP endpoint exposes `search` (`query`, optional `limit`), `describe` (`id`, `version`), and `execute` (`id`, `version`, `input`) among 15 gateway tools. Those gateways access the 896-tool catalog. The same endpoint also lists 8 catalog tools by name, taking the tool's own input directly: `decimal_sum`, `iban_validate`, `payment_card_validate`, `csv_group_count`, `csv_sql_query`, `iso_date_business_day_add`, `timezone_convert`, `xlsx_create`. The curated https://computefirst.net/mcp/chatgpt endpoint instead exposes 40 named operations, such as `decimal_add`, taking tool arguments directly; it has no generic search/describe/execute gateway. Read its listed schemas; its limits are smaller.
 
 Read [setup.md](references/setup.md) for Codex, Cursor, VS Code, generic clients, and skill installation. Read [protocol.md](references/protocol.md) only for raw MCP HTTP calls and envelope parsing.
 

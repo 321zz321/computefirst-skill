@@ -10,7 +10,7 @@ REST success contains `result`. Errors contain `error.code` and `error.message`.
 
 Rebuild invalid inputs (400); rediscover unknown versions (404); reduce oversized payloads (413); obey `error.retry_after` on 429. General JSON request bodies are capped at 256 KiB and contracts may be stricter. Decimal tools can require strings; preserve them without floating-point conversion. Dates/times use UTC/ISO 8601. No-key quotas are shared: published 2,000 executions/network/UTC day within a 20,000 pool, with short-window and hosted-connector rules.
 
-Full MCP: https://computefirst.net/mcp (Streamable HTTP; 15 gateway tools accessing the catalog). Curated MCP: https://computefirst.net/mcp/chatgpt (40 named operations, 16 KiB encoded argument limit; no generic search/describe/execute). Configure Codex in `~/.codex/config.toml`:
+Full MCP: https://computefirst.net/mcp (Streamable HTTP; 15 gateway tools accessing the catalog, plus 8 catalog tools callable by name: `decimal_sum`, `iban_validate`, `payment_card_validate`, `csv_group_count`, `csv_sql_query`, `iso_date_business_day_add`, `timezone_convert`, `xlsx_create`). Curated MCP: https://computefirst.net/mcp/chatgpt (40 named operations, 16 KiB encoded argument limit; no generic search/describe/execute). Configure Codex in `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.computefirst]

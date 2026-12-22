@@ -229,7 +229,7 @@ async function main() {
 
   const decimal = examples.find(example => example.id === 'decimal-add');
   assert(decimal, 'Missing decimal example for MCP parity check');
-  await checkMcp('/mcp', 15, decimal);
+  await checkMcp('/mcp', 23, decimal);
   await checkMcp('/mcp/chatgpt', 40, decimal);
   console.log(`PASS verify-examples: ${examples.length}/${examples.length} worked examples; ${count} catalog tools; both MCP endpoints`);
 }
