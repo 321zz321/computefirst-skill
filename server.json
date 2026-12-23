@@ -2,9 +2,25 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.321zz321/computefirst",
   "title": "ComputeFirst",
-  "description": "Free deterministic tools for math, data transforms, dates, text, statistics, finance, and units.",
-  "version": "1.0.0",
+  "description": "Free exact tools: money math, IBAN checks, business days, time zones, SQL on CSV, xlsx, charts.",
+  "version": "1.1.0",
   "websiteUrl": "https://computefirst.net",
+  "icons": [
+    {
+      "src": "https://computefirst.net/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://computefirst.net/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/321zz321/computefirst-skill",
     "source": "github"
