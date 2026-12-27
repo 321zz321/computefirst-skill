@@ -1,0 +1,1627 @@
+{
+ "about": "CRC check values and results for short messages.",
+ "sources": [
+  {
+   "name": "CRC RevEng catalogue",
+   "url": "https://reveng.sourceforge.io/crc-catalogue/all.htm",
+   "used_for": "names, parameters and check values"
+  }
+ ],
+ "computed_by_us": "The values lists are computed with a separate bit-by-bit Python CRC that also reproduces the catalogue check value of every model here. CRC-32/ISO-HDLC and CRC-16/XMODEM were also compared with Python zlib and binascii.",
+ "vectors": [
+  {
+   "name": "CRC-8/SMBUS",
+   "width": 8,
+   "poly": "07",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "00",
+   "check": "f4",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "00"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "00"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "00"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "f4"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "f4"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "5f"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "16"
+    }
+   ]
+  },
+  {
+   "name": "CRC-16/ARC",
+   "width": 16,
+   "poly": "8005",
+   "init": "0000",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000",
+   "check": "bb3d",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "bb3d"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "d6fa"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "9738"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "4a00"
+    }
+   ]
+  },
+  {
+   "name": "CRC-16/IBM-3740",
+   "width": 16,
+   "poly": "1021",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000",
+   "check": "29b1",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "ffff"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "e1f0"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "84c0"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "29b1"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "a501"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "514a"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "5b17"
+    }
+   ]
+  },
+  {
+   "name": "CRC-16/XMODEM",
+   "width": 16,
+   "poly": "1021",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000",
+   "check": "31c3",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "31c3"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "4438"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "9dd6"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "6a29"
+    }
+   ]
+  },
+  {
+   "name": "CRC-16/KERMIT",
+   "width": 16,
+   "poly": "1021",
+   "init": "0000",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000",
+   "check": "2189",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "2189"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "b6b2"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "58e9"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "9f37"
+    }
+   ]
+  },
+  {
+   "name": "CRC-16/MODBUS",
+   "width": 16,
+   "poly": "8005",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000",
+   "check": "4b37",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "ffff"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "40bf"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "2400"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "4b37"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "d18a"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "5749"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "4140"
+    }
+   ]
+  },
+  {
+   "name": "CRC-16/IBM-SDLC",
+   "width": 16,
+   "poly": "1021",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffff",
+   "check": "906e",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "f078"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "fcde"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "906e"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "d5ca"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "9e25"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "1c44"
+    }
+   ]
+  },
+  {
+   "name": "CRC-32/ISO-HDLC",
+   "width": 32,
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffff",
+   "check": "cbf43926",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "00000000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "d202ef8d"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "2144df1c"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "cbf43926"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "e0117757"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "352441c2"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "a098974d"
+    }
+   ]
+  },
+  {
+   "name": "CRC-32/ISCSI",
+   "width": 32,
+   "poly": "1edc6f41",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffff",
+   "check": "e3069283",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "00000000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "527d5351"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "48674bc7"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "e3069283"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "a8dab577"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "364b3fb7"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "077289c1"
+    }
+   ]
+  },
+  {
+   "name": "CRC-32/BZIP2",
+   "width": 32,
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffffffff",
+   "check": "fc891918",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "00000000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "b1f7404b"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "38fb2284"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "fc891918"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "abd0e8f0"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "648cbb73"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "55f05c70"
+    }
+   ]
+  },
+  {
+   "name": "CRC-32/MPEG-2",
+   "width": 32,
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "00000000",
+   "check": "0376e6e7",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "ffffffff"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "4e08bfb4"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "c704dd7b"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "0376e6e7"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "542f170f"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "9b73448c"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "aa0fa38f"
+    }
+   ]
+  },
+  {
+   "name": "CRC-32/CKSUM",
+   "width": 32,
+   "poly": "04c11db7",
+   "init": "00000000",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffffffff",
+   "check": "765e7680",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "ffffffff"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "ffffffff"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "ffffffff"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "765e7680"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "3a3946c8"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "d3e8c673"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "3cf4e729"
+    }
+   ]
+  },
+  {
+   "name": "CRC-32/JAMCRC",
+   "width": 32,
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "00000000",
+   "check": "340bc6d9",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "ffffffff"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "2dfd1072"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "debb20e3"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "340bc6d9"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "1fee88a8"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "cadbbe3d"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "5f6768b2"
+    }
+   ]
+  },
+  {
+   "name": "CRC-64/ECMA-182",
+   "width": 64,
+   "poly": "42f0e1eba9ea3693",
+   "init": "0000000000000000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000000000000000",
+   "check": "6c40df5f0b497347",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000000000000000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "0000000000000000"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "0000000000000000"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "6c40df5f0b497347"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "9a720973df4aec08"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "66501a349a0e0855"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "baf5dce9dd316058"
+    }
+   ]
+  },
+  {
+   "name": "CRC-64/XZ",
+   "width": 64,
+   "poly": "42f0e1eba9ea3693",
+   "init": "ffffffffffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffffffffffff",
+   "check": "995dc9bbdf1939fa",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000000000000000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "1fada17364673f59"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "f4a586351e1b9f4b"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "995dc9bbdf1939fa"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "344263ad10a90458"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "2cd8094a1a277627"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "9dda50565c0d0bbf"
+    }
+   ]
+  },
+  {
+   "name": "CRC-64/NVME",
+   "width": 64,
+   "poly": "ad93d23594c93659",
+   "init": "ffffffffffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffffffffffff",
+   "check": "ae8b14860a799888",
+   "values": [
+    {
+     "message": "empty",
+     "message_hex": "",
+     "crc_hex": "0000000000000000"
+    },
+    {
+     "message": "one zero byte",
+     "message_hex": "00",
+     "crc_hex": "d5da5047efec8728"
+    },
+    {
+     "message": "four zero bytes",
+     "message_hex": "00000000",
+     "crc_hex": "6db811e5a1da5024"
+    },
+    {
+     "message": "123456789",
+     "message_hex": "313233343536373839",
+     "crc_hex": "ae8b14860a799888"
+    },
+    {
+     "message": "123456789 with a line feed",
+     "message_hex": "3132333435363738390a",
+     "crc_hex": "b1c5a9eaa5c625f7"
+    },
+    {
+     "message": "abc",
+     "message_hex": "616263",
+     "crc_hex": "05e5cabb3fc1faeb"
+    },
+    {
+     "message": "UTF-8 text שלום",
+     "message_hex": "d7a9d79cd795d79d",
+     "crc_hex": "6e331a51b2f70ee0"
+    }
+   ]
+  }
+ ],
+ "check_values": [
+  {
+   "name": "CRC-8/AUTOSAR",
+   "width": 8,
+   "check": "df",
+   "aliases": [],
+   "poly": "2f",
+   "init": "ff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ff"
+  },
+  {
+   "name": "CRC-8/BLUETOOTH",
+   "width": 8,
+   "check": "26",
+   "aliases": [],
+   "poly": "a7",
+   "init": "00",
+   "refin": true,
+   "refout": true,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/CDMA2000",
+   "width": 8,
+   "check": "da",
+   "aliases": [],
+   "poly": "9b",
+   "init": "ff",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/DARC",
+   "width": 8,
+   "check": "15",
+   "aliases": [],
+   "poly": "39",
+   "init": "00",
+   "refin": true,
+   "refout": true,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/DVB-S2",
+   "width": 8,
+   "check": "bc",
+   "aliases": [],
+   "poly": "d5",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/GSM-A",
+   "width": 8,
+   "check": "37",
+   "aliases": [],
+   "poly": "1d",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/GSM-B",
+   "width": 8,
+   "check": "94",
+   "aliases": [],
+   "poly": "49",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "ff"
+  },
+  {
+   "name": "CRC-8/HITAG",
+   "width": 8,
+   "check": "b4",
+   "aliases": [],
+   "poly": "1d",
+   "init": "ff",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/I-432-1",
+   "width": 8,
+   "check": "a1",
+   "aliases": [
+    "CRC-8/ITU"
+   ],
+   "poly": "07",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "55"
+  },
+  {
+   "name": "CRC-8/I-CODE",
+   "width": 8,
+   "check": "7e",
+   "aliases": [],
+   "poly": "1d",
+   "init": "fd",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/LTE",
+   "width": 8,
+   "check": "ea",
+   "aliases": [],
+   "poly": "9b",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/MAXIM-DOW",
+   "width": 8,
+   "check": "a1",
+   "aliases": [
+    "CRC-8/MAXIM",
+    "DOW-CRC"
+   ],
+   "poly": "31",
+   "init": "00",
+   "refin": true,
+   "refout": true,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/MIFARE-MAD",
+   "width": 8,
+   "check": "99",
+   "aliases": [],
+   "poly": "1d",
+   "init": "c7",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/NRSC-5",
+   "width": 8,
+   "check": "f7",
+   "aliases": [],
+   "poly": "31",
+   "init": "ff",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/OPENSAFETY",
+   "width": 8,
+   "check": "3e",
+   "aliases": [],
+   "poly": "2f",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/ROHC",
+   "width": 8,
+   "check": "d0",
+   "aliases": [],
+   "poly": "07",
+   "init": "ff",
+   "refin": true,
+   "refout": true,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/SAE-J1850",
+   "width": 8,
+   "check": "4b",
+   "aliases": [],
+   "poly": "1d",
+   "init": "ff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ff"
+  },
+  {
+   "name": "CRC-8/SMBUS",
+   "width": 8,
+   "check": "f4",
+   "aliases": [
+    "CRC-8"
+   ],
+   "poly": "07",
+   "init": "00",
+   "refin": false,
+   "refout": false,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/TECH-3250",
+   "width": 8,
+   "check": "97",
+   "aliases": [
+    "CRC-8/AES",
+    "CRC-8/EBU"
+   ],
+   "poly": "1d",
+   "init": "ff",
+   "refin": true,
+   "refout": true,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-8/WCDMA",
+   "width": 8,
+   "check": "25",
+   "aliases": [],
+   "poly": "9b",
+   "init": "00",
+   "refin": true,
+   "refout": true,
+   "xorout": "00"
+  },
+  {
+   "name": "CRC-16/ARC",
+   "width": 16,
+   "check": "bb3d",
+   "aliases": [
+    "ARC",
+    "CRC-16",
+    "CRC-16/LHA",
+    "CRC-IBM"
+   ],
+   "poly": "8005",
+   "init": "0000",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/CDMA2000",
+   "width": 16,
+   "check": "4c06",
+   "aliases": [],
+   "poly": "c867",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/CMS",
+   "width": 16,
+   "check": "aee7",
+   "aliases": [],
+   "poly": "8005",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/DDS-110",
+   "width": 16,
+   "check": "9ecf",
+   "aliases": [],
+   "poly": "8005",
+   "init": "800d",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/DECT-R",
+   "width": 16,
+   "check": "007e",
+   "aliases": [
+    "R-CRC-16"
+   ],
+   "poly": "0589",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0001"
+  },
+  {
+   "name": "CRC-16/DECT-X",
+   "width": 16,
+   "check": "007f",
+   "aliases": [
+    "X-CRC-16"
+   ],
+   "poly": "0589",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/DNP",
+   "width": 16,
+   "check": "ea82",
+   "aliases": [],
+   "poly": "3d65",
+   "init": "0000",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/EN-13757",
+   "width": 16,
+   "check": "c2b7",
+   "aliases": [],
+   "poly": "3d65",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/GENIBUS",
+   "width": 16,
+   "check": "d64e",
+   "aliases": [
+    "CRC-16/DARC",
+    "CRC-16/EPC",
+    "CRC-16/EPC-C1G2",
+    "CRC-16/I-CODE"
+   ],
+   "poly": "1021",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/GSM",
+   "width": 16,
+   "check": "ce3c",
+   "aliases": [],
+   "poly": "1021",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/IBM-3740",
+   "width": 16,
+   "check": "29b1",
+   "aliases": [
+    "CRC-16/AUTOSAR",
+    "CRC-16/CCITT-FALSE"
+   ],
+   "poly": "1021",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/IBM-SDLC",
+   "width": 16,
+   "check": "906e",
+   "aliases": [
+    "CRC-16/ISO-HDLC",
+    "CRC-16/ISO-IEC-14443-3-B",
+    "CRC-16/X-25",
+    "CRC-B",
+    "X-25"
+   ],
+   "poly": "1021",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/ISO-IEC-14443-3-A",
+   "width": 16,
+   "check": "bf05",
+   "aliases": [
+    "CRC-A"
+   ],
+   "poly": "1021",
+   "init": "c6c6",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/KERMIT",
+   "width": 16,
+   "check": "2189",
+   "aliases": [
+    "CRC-16/BLUETOOTH",
+    "CRC-16/CCITT",
+    "CRC-16/CCITT-TRUE",
+    "CRC-16/V-41-LSB",
+    "CRC-CCITT",
+    "KERMIT"
+   ],
+   "poly": "1021",
+   "init": "0000",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/LJ1200",
+   "width": 16,
+   "check": "bdf4",
+   "aliases": [],
+   "poly": "6f63",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/M17",
+   "width": 16,
+   "check": "772b",
+   "aliases": [],
+   "poly": "5935",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/MAXIM-DOW",
+   "width": 16,
+   "check": "44c2",
+   "aliases": [
+    "CRC-16/MAXIM"
+   ],
+   "poly": "8005",
+   "init": "0000",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/MCRF4XX",
+   "width": 16,
+   "check": "6f91",
+   "aliases": [],
+   "poly": "1021",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/MODBUS",
+   "width": 16,
+   "check": "4b37",
+   "aliases": [
+    "MODBUS"
+   ],
+   "poly": "8005",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/NRSC-5",
+   "width": 16,
+   "check": "a066",
+   "aliases": [],
+   "poly": "080b",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/OPENSAFETY-A",
+   "width": 16,
+   "check": "5d38",
+   "aliases": [],
+   "poly": "5935",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/OPENSAFETY-B",
+   "width": 16,
+   "check": "20fe",
+   "aliases": [],
+   "poly": "755b",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/PROFIBUS",
+   "width": 16,
+   "check": "a819",
+   "aliases": [
+    "CRC-16/IEC-61158-2"
+   ],
+   "poly": "1dcf",
+   "init": "ffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/RIELLO",
+   "width": 16,
+   "check": "63d0",
+   "aliases": [],
+   "poly": "1021",
+   "init": "b2aa",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/SPI-FUJITSU",
+   "width": 16,
+   "check": "e5cc",
+   "aliases": [
+    "CRC-16/AUG-CCITT"
+   ],
+   "poly": "1021",
+   "init": "1d0f",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/T10-DIF",
+   "width": 16,
+   "check": "d0db",
+   "aliases": [],
+   "poly": "8bb7",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/TELEDISK",
+   "width": 16,
+   "check": "0fb3",
+   "aliases": [],
+   "poly": "a097",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/TMS37157",
+   "width": 16,
+   "check": "26b1",
+   "aliases": [],
+   "poly": "1021",
+   "init": "89ec",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/UMTS",
+   "width": 16,
+   "check": "fee8",
+   "aliases": [
+    "CRC-16/BUYPASS",
+    "CRC-16/VERIFONE"
+   ],
+   "poly": "8005",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-16/USB",
+   "width": 16,
+   "check": "b4c8",
+   "aliases": [],
+   "poly": "8005",
+   "init": "ffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffff"
+  },
+  {
+   "name": "CRC-16/XMODEM",
+   "width": 16,
+   "check": "31c3",
+   "aliases": [
+    "CRC-16/ACORN",
+    "CRC-16/LTE",
+    "CRC-16/V-41-MSB",
+    "XMODEM",
+    "ZMODEM"
+   ],
+   "poly": "1021",
+   "init": "0000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000"
+  },
+  {
+   "name": "CRC-32/AIXM",
+   "width": 32,
+   "check": "3010bf7f",
+   "aliases": [
+    "CRC-32Q"
+   ],
+   "poly": "814141ab",
+   "init": "00000000",
+   "refin": false,
+   "refout": false,
+   "xorout": "00000000"
+  },
+  {
+   "name": "CRC-32/AUTOSAR",
+   "width": 32,
+   "check": "1697d06a",
+   "aliases": [],
+   "poly": "f4acfb13",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffff"
+  },
+  {
+   "name": "CRC-32/BASE91-D",
+   "width": 32,
+   "check": "87315576",
+   "aliases": [
+    "CRC-32D"
+   ],
+   "poly": "a833982b",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffff"
+  },
+  {
+   "name": "CRC-32/BZIP2",
+   "width": 32,
+   "check": "fc891918",
+   "aliases": [
+    "CRC-32/AAL5",
+    "CRC-32/DECT-B",
+    "B-CRC-32"
+   ],
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffffffff"
+  },
+  {
+   "name": "CRC-32/CD-ROM-EDC",
+   "width": 32,
+   "check": "6ec2edc4",
+   "aliases": [],
+   "poly": "8001801b",
+   "init": "00000000",
+   "refin": true,
+   "refout": true,
+   "xorout": "00000000"
+  },
+  {
+   "name": "CRC-32/CKSUM",
+   "width": 32,
+   "check": "765e7680",
+   "aliases": [
+    "CKSUM",
+    "CRC-32/POSIX"
+   ],
+   "poly": "04c11db7",
+   "init": "00000000",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffffffff"
+  },
+  {
+   "name": "CRC-32/ISCSI",
+   "width": 32,
+   "check": "e3069283",
+   "aliases": [
+    "CRC-32/BASE91-C",
+    "CRC-32/CASTAGNOLI",
+    "CRC-32/INTERLAKEN",
+    "CRC-32C",
+    "CRC-32/NVME"
+   ],
+   "poly": "1edc6f41",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffff"
+  },
+  {
+   "name": "CRC-32/ISO-HDLC",
+   "width": 32,
+   "check": "cbf43926",
+   "aliases": [
+    "CRC-32",
+    "CRC-32/ADCCP",
+    "CRC-32/V-42",
+    "CRC-32/XZ",
+    "PKZIP"
+   ],
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffff"
+  },
+  {
+   "name": "CRC-32/JAMCRC",
+   "width": 32,
+   "check": "340bc6d9",
+   "aliases": [
+    "JAMCRC"
+   ],
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "00000000"
+  },
+  {
+   "name": "CRC-32/MEF",
+   "width": 32,
+   "check": "d2c22f51",
+   "aliases": [],
+   "poly": "741b8cd7",
+   "init": "ffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "00000000"
+  },
+  {
+   "name": "CRC-32/MPEG-2",
+   "width": 32,
+   "check": "0376e6e7",
+   "aliases": [],
+   "poly": "04c11db7",
+   "init": "ffffffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "00000000"
+  },
+  {
+   "name": "CRC-32/XFER",
+   "width": 32,
+   "check": "bd0be338",
+   "aliases": [
+    "XFER"
+   ],
+   "poly": "000000af",
+   "init": "00000000",
+   "refin": false,
+   "refout": false,
+   "xorout": "00000000"
+  },
+  {
+   "name": "CRC-64/ECMA-182",
+   "width": 64,
+   "check": "6c40df5f0b497347",
+   "aliases": [
+    "CRC-64"
+   ],
+   "poly": "42f0e1eba9ea3693",
+   "init": "0000000000000000",
+   "refin": false,
+   "refout": false,
+   "xorout": "0000000000000000"
+  },
+  {
+   "name": "CRC-64/GO-ISO",
+   "width": 64,
+   "check": "b90956c775a41001",
+   "aliases": [],
+   "poly": "000000000000001b",
+   "init": "ffffffffffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffffffffffff"
+  },
+  {
+   "name": "CRC-64/MS",
+   "width": 64,
+   "check": "75d4b74f024eceea",
+   "aliases": [],
+   "poly": "259c84cba6426349",
+   "init": "ffffffffffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000000000000000"
+  },
+  {
+   "name": "CRC-64/NVME",
+   "width": 64,
+   "check": "ae8b14860a799888",
+   "aliases": [],
+   "poly": "ad93d23594c93659",
+   "init": "ffffffffffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffffffffffff"
+  },
+  {
+   "name": "CRC-64/REDIS",
+   "width": 64,
+   "check": "e9c6d914c4b8d9ca",
+   "aliases": [],
+   "poly": "ad93d23594c935a9",
+   "init": "0000000000000000",
+   "refin": true,
+   "refout": true,
+   "xorout": "0000000000000000"
+  },
+  {
+   "name": "CRC-64/WE",
+   "width": 64,
+   "check": "62ec59e3f1a4f00a",
+   "aliases": [],
+   "poly": "42f0e1eba9ea3693",
+   "init": "ffffffffffffffff",
+   "refin": false,
+   "refout": false,
+   "xorout": "ffffffffffffffff"
+  },
+  {
+   "name": "CRC-64/XZ",
+   "width": 64,
+   "check": "995dc9bbdf1939fa",
+   "aliases": [
+    "CRC-64/GO-ECMA"
+   ],
+   "poly": "42f0e1eba9ea3693",
+   "init": "ffffffffffffffff",
+   "refin": true,
+   "refout": true,
+   "xorout": "ffffffffffffffff"
+  }
+ ]
+}
