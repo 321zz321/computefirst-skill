@@ -40,6 +40,12 @@ For Codex skill discovery, copy `skills/computefirst/` into `.agents/skills/comp
 
 Read **[the skill](skills/computefirst/SKILL.md)** for selection rules, exact requests, limits, and six actual API results. [AGENTS.md](AGENTS.md) provides condensed guidance. The full MCP route exposes gateway tools; `/mcp/chatgpt` offers 40 named operations with smaller limits.
 
+## Test vectors you can use without us
+
+[vectors/](vectors/README.md) holds JSON test vectors with named sources for Avro schema fingerprints, HMAC and CRC, for anyone who writes or ports one of these functions.
+
+## Check this repository
+
 Verify with Node.js 22+ and network access:
 
 ```sh

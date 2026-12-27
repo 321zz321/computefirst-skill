@@ -1,0 +1,510 @@
+{
+ "about": "HMAC results for MD5, SHA-1, SHA-2 and SHA-3. Keys and messages are bytes written as hex.",
+ "sources": [
+  {
+   "name": "RFC 2202",
+   "url": "https://www.rfc-editor.org/rfc/rfc2202",
+   "used_for": "MD5 and SHA-1"
+  },
+  {
+   "name": "RFC 4231",
+   "url": "https://www.rfc-editor.org/rfc/rfc4231",
+   "used_for": "SHA-224, SHA-256, SHA-384 and SHA-512"
+  },
+  {
+   "name": "NIST HMAC-SHA3 examples",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/HMAC_SHA3-224.pdf",
+   "used_for": "SHA3-224"
+  },
+  {
+   "name": "NIST HMAC-SHA3 examples",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/HMAC_SHA3-256.pdf",
+   "used_for": "SHA3-256"
+  },
+  {
+   "name": "NIST HMAC-SHA3 examples",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/HMAC_SHA3-384.pdf",
+   "used_for": "SHA3-384"
+  },
+  {
+   "name": "NIST HMAC-SHA3 examples",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/HMAC_SHA3-512.pdf",
+   "used_for": "SHA3-512"
+  }
+ ],
+ "computed_by_us": "Nothing: every mac_hex is the value in the source, and Python hmac gives the same result. truncated_to_bytes marks results the source cuts short.",
+ "vectors": [
+  {
+   "source": "RFC 4231",
+   "case": 1,
+   "algorithm": "sha224",
+   "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "message_hex": "4869205468657265",
+   "mac_hex": "896fb1128abbdf196832107cd49df33f47b4b1169912ba4f53684b22"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 1,
+   "algorithm": "sha256",
+   "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "message_hex": "4869205468657265",
+   "mac_hex": "b0344c61d8db38535ca8afceaf0bf12b881dc200c9833da726e9376c2e32cff7"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 1,
+   "algorithm": "sha384",
+   "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "message_hex": "4869205468657265",
+   "mac_hex": "afd03944d84895626b0825f4ab46907f15f9dadbe4101ec682aa034c7cebc59cfaea9ea9076ede7f4af152e8b2fa9cb6"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 1,
+   "algorithm": "sha512",
+   "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "message_hex": "4869205468657265",
+   "mac_hex": "87aa7cdea5ef619d4ff0b4241a1d6cb02379f4e2ce4ec2787ad0b30545e17cdedaa833b7d6b8a702038b274eaea3f4e4be9d914eeb61f1702e696c203a126854"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 2,
+   "algorithm": "sha224",
+   "key_hex": "4a656665",
+   "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+   "mac_hex": "a30e01098bc6dbbf45690f3a7e9e6d0f8bbea2a39e6148008fd05e44"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 2,
+   "algorithm": "sha256",
+   "key_hex": "4a656665",
+   "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+   "mac_hex": "5bdcc146bf60754e6a042426089575c75a003f089d2739839dec58b964ec3843"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 2,
+   "algorithm": "sha384",
+   "key_hex": "4a656665",
+   "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+   "mac_hex": "af45d2e376484031617f78d2b58a6b1b9c7ef464f5a01b47e42ec3736322445e8e2240ca5e69e2c78b3239ecfab21649"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 2,
+   "algorithm": "sha512",
+   "key_hex": "4a656665",
+   "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+   "mac_hex": "164b7a7bfcf819e2e395fbe73b56e0a387bd64222e831fd610270cd7ea2505549758bf75c05a994a6d034f65f8f0e6fdcaeab1a34d4a6b4b636e070a38bce737"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 3,
+   "algorithm": "sha224",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "mac_hex": "7fb3cb3588c6c1f6ffa9694d7d6ad2649365b0c1f65d69d1ec8333ea"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 3,
+   "algorithm": "sha256",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "mac_hex": "773ea91e36800e46854db8ebd09181a72959098b3ef8c122d9635514ced565fe"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 3,
+   "algorithm": "sha384",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "mac_hex": "88062608d3e6ad8a0aa2ace014c8a86f0aa635d947ac9febe83ef4e55966144b2a5ab39dc13814b94e3ab6e101a34f27"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 3,
+   "algorithm": "sha512",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "mac_hex": "fa73b0089d56a284efb0f0756c890be9b1b5dbdd8ee81a3655f83e33b2279d39bf3e848279a722c806b485a47e67c807b946a337bee8942674278859e13292fb"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 4,
+   "algorithm": "sha224",
+   "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+   "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+   "mac_hex": "6c11506874013cac6a2abc1bb382627cec6a90d86efc012de7afec5a"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 4,
+   "algorithm": "sha256",
+   "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+   "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+   "mac_hex": "82558a389a443c0ea4cc819899f2083a85f0faa3e578f8077a2e3ff46729665b"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 4,
+   "algorithm": "sha384",
+   "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+   "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+   "mac_hex": "3e8a69b7783c25851933ab6290af6ca77a9981480850009cc5577c6e1f573b4e6801dd23c4a7d679ccf8a386c674cffb"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 4,
+   "algorithm": "sha512",
+   "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+   "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+   "mac_hex": "b0ba465637458c6990e5a8c5f61d4af7e576d97ff94b872de76f8050361ee3dba91ca5c11aa25eb4d679275cc5788063a5f19741120c4f2de2adebeb10a298dd"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 5,
+   "algorithm": "sha224",
+   "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+   "message_hex": "546573742057697468205472756e636174696f6e",
+   "mac_hex": "0e2aea68a90c8d37c988bcdb9fca6fa8",
+   "truncated_to_bytes": 16
+  },
+  {
+   "source": "RFC 4231",
+   "case": 5,
+   "algorithm": "sha256",
+   "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+   "message_hex": "546573742057697468205472756e636174696f6e",
+   "mac_hex": "a3b6167473100ee06e0c796c2955552b",
+   "truncated_to_bytes": 16
+  },
+  {
+   "source": "RFC 4231",
+   "case": 5,
+   "algorithm": "sha384",
+   "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+   "message_hex": "546573742057697468205472756e636174696f6e",
+   "mac_hex": "3abf34c3503b2a23a46efc619baef897",
+   "truncated_to_bytes": 16
+  },
+  {
+   "source": "RFC 4231",
+   "case": 5,
+   "algorithm": "sha512",
+   "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+   "message_hex": "546573742057697468205472756e636174696f6e",
+   "mac_hex": "415fad6271580a531d4179bc891d87a6",
+   "truncated_to_bytes": 16
+  },
+  {
+   "source": "RFC 4231",
+   "case": 6,
+   "algorithm": "sha224",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+   "mac_hex": "95e9a0db962095adaebe9b2d6f0dbce2d499f112f2d2b7273fa6870e"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 6,
+   "algorithm": "sha256",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+   "mac_hex": "60e431591ee0b67f0d8a26aacbf5b77f8e0bc6213728c5140546040f0ee37f54"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 6,
+   "algorithm": "sha384",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+   "mac_hex": "4ece084485813e9088d2c63a041bc5b44f9ef1012a2b588f3cd11f05033ac4c60c2ef6ab4030fe8296248df163f44952"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 6,
+   "algorithm": "sha512",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+   "mac_hex": "80b24263c7c1a3ebb71493c1dd7be8b49b46d1f41b4aeec1121b013783f8f3526b56d037e05f2598bd0fd2215d6a1e5295e64f73f63f0aec8b915a985d786598"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 7,
+   "algorithm": "sha224",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+   "mac_hex": "3a854166ac5d9f023f54d517d0b39dbd946770db9c2b95c9f6f565d1"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 7,
+   "algorithm": "sha256",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+   "mac_hex": "9b09ffa71b942fcb27635fbcd5b0e944bfdc63644f0713938a7f51535c3a35e2"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 7,
+   "algorithm": "sha384",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+   "mac_hex": "6617178e941f020d351e2f254e8fd32c602420feb0b8fb9adccebb82461e99c5a678cc31e799176d3860e6110c46523e"
+  },
+  {
+   "source": "RFC 4231",
+   "case": 7,
+   "algorithm": "sha512",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "5468697320697320612074657374207573696e672061206c6172676572207468616e20626c6f636b2d73697a65206b657920616e642061206c6172676572207468616e20626c6f636b2d73697a6520646174612e20546865206b6579206e6565647320746f20626520686173686564206265666f7265206265696e6720757365642062792074686520484d414320616c676f726974686d2e",
+   "mac_hex": "e37b6a775dc87dbaa4dfa9f96e5e3ffddebd71f8867289865df5a32d20cdc944b6022cac3c4982b10d5eeb55c3e4de15134676fb6de0446065c97440fa8c6a58"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 1,
+   "algorithm": "md5",
+   "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "message_hex": "4869205468657265",
+   "mac_hex": "9294727a3638bb1c13f48ef8158bfc9d"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 2,
+   "algorithm": "md5",
+   "key_hex": "4a656665",
+   "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+   "mac_hex": "750c783e6ab0b503eaa86e310a5db738"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 3,
+   "algorithm": "md5",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "mac_hex": "56be34521d144c88dbb8c733f0e8b3f6"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 4,
+   "algorithm": "md5",
+   "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+   "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+   "mac_hex": "697eaf0aca3a3aea3a75164746ffaa79"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 5,
+   "algorithm": "md5",
+   "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+   "message_hex": "546573742057697468205472756e636174696f6e",
+   "mac_hex": "56461ef2342edc00f9bab995690efd4c"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 6,
+   "algorithm": "md5",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+   "mac_hex": "6b1ab7fe4bd7bf8f0b62e6ce61b9d0cd"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 7,
+   "algorithm": "md5",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b657920616e64204c6172676572205468616e204f6e6520426c6f636b2d53697a652044617461",
+   "mac_hex": "6f630fad67cda0ee1fb1f562db3aa53e"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 1,
+   "algorithm": "sha1",
+   "key_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "message_hex": "4869205468657265",
+   "mac_hex": "b617318655057264e28bc0b6fb378c8ef146be00"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 2,
+   "algorithm": "sha1",
+   "key_hex": "4a656665",
+   "message_hex": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+   "mac_hex": "effcdf6ae5eb2fa2d27416d5f184df9c259a7c79"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 3,
+   "algorithm": "sha1",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+   "mac_hex": "125d7342b9ac11cd91a39af48aa17b4f63f175d3"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 4,
+   "algorithm": "sha1",
+   "key_hex": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+   "message_hex": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+   "mac_hex": "4c9007f4026250c6bc8414f9bf50c86c2d7235da"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 5,
+   "algorithm": "sha1",
+   "key_hex": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+   "message_hex": "546573742057697468205472756e636174696f6e",
+   "mac_hex": "4c1a03424b55e07fe7f27be1d58bb9324a9a5a04"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 6,
+   "algorithm": "sha1",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b6579202d2048617368204b6579204669727374",
+   "mac_hex": "aa4ae5e15272d00e95705637ce8a3b55ed402112"
+  },
+  {
+   "source": "RFC 2202",
+   "case": 7,
+   "algorithm": "sha1",
+   "key_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "message_hex": "54657374205573696e67204c6172676572205468616e20426c6f636b2d53697a65204b657920616e64204c6172676572205468616e204f6e6520426c6f636b2d53697a652044617461",
+   "mac_hex": "e8e99d0f45237d786d6bbaa7965c7808bbff1a91"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 1,
+   "algorithm": "sha3-224",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e",
+   "mac_hex": "332cfd59347fdb8e576e77260be4aba2d6dc53117b3bfb52c6d18c04"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 2,
+   "algorithm": "sha3-224",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3d626c6f636b6c656e",
+   "mac_hex": "d8b733bcf66c644a12323d564e24dcf3fc75f231f3b67968359100c7"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 3,
+   "algorithm": "sha3-224",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaab",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3e626c6f636b6c656e",
+   "mac_hex": "078695eecc227c636ad31d063a15dd05a7e819a66ec6d8de1e193e59"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 4,
+   "algorithm": "sha3-224",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e2c2077697468207472756e636174656420746167",
+   "mac_hex": "8569c54cbb00a9b78ff1b391b0e5",
+   "truncated_to_bytes": 14
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 1,
+   "algorithm": "sha3-256",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e",
+   "mac_hex": "4fe8e202c4f058e8dddc23d8c34e467343e23555e24fc2f025d598f558f67205"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 2,
+   "algorithm": "sha3-256",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f8081828384858687",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3d626c6f636b6c656e",
+   "mac_hex": "68b94e2e538a9be4103bebb5aa016d47961d4d1aa906061313b557f8af2c3faa"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 3,
+   "algorithm": "sha3-256",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3e626c6f636b6c656e",
+   "mac_hex": "9bcf2c238e235c3ce88404e813bd2f3a97185ac6f238c63d6229a00b07974258"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 4,
+   "algorithm": "sha3-256",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e2c2077697468207472756e636174656420746167",
+   "mac_hex": "c8dc7148d8c1423aa549105dafdf9cad",
+   "truncated_to_bytes": 16
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 1,
+   "algorithm": "sha3-384",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e",
+   "mac_hex": "d588a3c51f3f2d906e8298c1199aa8ff6296218127f6b38a90b6afe2c5617725bc99987f79b22a557b6520db710b7f42"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 2,
+   "algorithm": "sha3-384",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f6061626364656667",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3d626c6f636b6c656e",
+   "mac_hex": "a27d24b592e8c8cbf6d4ce6fc5bf62d8fc98bf2d486640d9eb8099e24047837f5f3bffbe92dcce90b4ed5b1e7e44fa90"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 3,
+   "algorithm": "sha3-384",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f9091929394959697",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3e626c6f636b6c656e",
+   "mac_hex": "e5ae4c739f455279368ebf36d4f5354c95aa184c899d3870e460ebc288ef1f9470053f73f7c6da2a71bcaec38ce7d6ac"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 4,
+   "algorithm": "sha3-384",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e2c2077697468207472756e636174656420746167",
+   "mac_hex": "25f4bf53606e91af79d24a4bb1fd6aecd44414a30c8ebb0a",
+   "truncated_to_bytes": 24
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 1,
+   "algorithm": "sha3-512",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e",
+   "mac_hex": "4efd629d6c71bf86162658f29943b1c308ce27cdfa6db0d9c3ce81763f9cbce5f7ebe9868031db1a8f8eb7b6b95e5c5e3f657a8996c86a2f6527e307f0213196"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 2,
+   "algorithm": "sha3-512",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f4041424344454647",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3d626c6f636b6c656e",
+   "mac_hex": "544e257ea2a3e5ea19a590e6a24b724ce6327757723fe2751b75bf007d80f6b360744bf1b7a88ea585f9765b47911976d3191cf83c039f5ffab0d29cc9d9b6da"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 3,
+   "algorithm": "sha3-512",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f8081828384858687",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3e626c6f636b6c656e",
+   "mac_hex": "5f464f5e5b7848e3885e49b2c385f0694985d0e38966242dc4a5fe3fea4b37d46b65ceced5dcf59438dd840bab22269f0ba7febdb9fcf74602a35666b2a32915"
+  },
+  {
+   "source": "NIST HMAC-SHA3 examples",
+   "case": 4,
+   "algorithm": "sha3-512",
+   "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+   "message_hex": "53616d706c65206d65737361676520666f72206b65796c656e3c626c6f636b6c656e2c2077697468207472756e636174656420746167",
+   "mac_hex": "7bb06d859257b25ce73ca700df34c5cbef5c898bac91029e0b27975d4e526a08",
+   "truncated_to_bytes": 32
+  }
+ ]
+}
